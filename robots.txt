@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kvtroofing.com/sitemap.xml
